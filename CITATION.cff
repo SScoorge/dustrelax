@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use dustrelax in your research, please cite this software release."
+type: software
+title: "dustrelax: A steady-state dust coagulation, fragmentation, and transport solver for protoplanetary disks"
+authors:
+  - family-names: Yang
+    given-names: Linhan
+    orcid: "https://orcid.org/0009-0002-8049-6554"
+version: "2.1.0"
+repository-code: "https://github.com/SScoorge/dustrelax"
+license: MIT
+keywords:
+  - protoplanetary disks
+  - dust evolution
+  - coagulation
+  - fragmentation
+  - dust transport
